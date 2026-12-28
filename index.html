@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171b19"><title>STORY — The Bible, one story at a time</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+<a class="brand" href="#"><b>STORY</b><small>THE BIBLE, ONE STORY AT A TIME</small></a>
+<nav><button class="tab active" data-view="discover">Discover</button><button class="tab" data-view="saved">Saved <span id="saved-count">0</span></button></nav>
+</header>
+<main>
+<section class="intro"><p class="eyebrow">A LITTLE TIME IN A BIG STORY</p><h1>Keep scrolling.<br><em>Find something that stays with you.</em></h1><p class="muted">Explore the people, turning points, questions, and surprising details woven through the Bible.</p></section>
+<section class="controls">
+<input id="search" type="search" placeholder="Search stories, people, or themes…">
+<div id="filters" class="filters">
+<button class="chip selected" data-theme="All">All stories</button><button class="chip" data-theme="Courage">Courage</button><button class="chip" data-theme="Faith">Faith</button><button class="chip" data-theme="Forgiveness">Forgiveness</button><button class="chip" data-theme="Wisdom">Wisdom</button><button class="chip" data-theme="Hope">Hope</button>
+</div></section>
+<section id="feed" class="feed"></section><section id="empty" class="empty hidden"><h2>No stories found</h2><p>Try another search or theme.</p></section>
+<footer><b>STORY</b><p>Read slowly. Think honestly. Keep going.</p><small>Original summaries and commentary. Scripture references point to the biblical text.</small></footer>
+</main>
+<dialog id="story-dialog"><button class="close" id="close-dialog">×</button><div id="dialog-content"></div></dialog>
+<script src="stories.js"></script><script src="app.js"></script>
+</body></html>
